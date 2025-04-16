@@ -26,9 +26,9 @@ require (
 	github.com/spf13/viper v1.3.2
 	github.com/stretchr/testify v1.5.0
 	go.opencensus.io v0.22.3
-	golang.org/x/net v0.0.0-20191004110552-13f9640d40b9
+	golang.org/x/net v0.38.0
 	golang.org/x/time v0.0.0-20190308202827-9d24e82272b4
-	golang.org/x/tools v0.0.0-20190920225731-5eefd052ad72
+	golang.org/x/tools v0.21.1-0.20240508182429-e35e4ccd0d2d
 	google.golang.org/genproto v0.0.0-20191009194640-548a555dbc03
 	google.golang.org/grpc v1.23.1
 	gopkg.in/DATA-DOG/go-sqlmock.v1 v1.3.0 // indirect
